@@ -1,0 +1,27 @@
+# Visual Studio Project Files
+.vs/
+*.vcxproj.user
+*.vcxproj.filters
+*.sln.docstates
+
+# 빌드 및 디버그 관련 파일 (크기가 큰 파일들)
+[Dd]ebug/
+[Rr]elease/
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.idb
+*.tlb
+*.tlh
+*.tli
+*.ncb
+*.suo
+*.user
+*.aps
+
+# MFC/Precompiled Header 관련
+*.pch     # 82MB였던 Precompiled Header 파일
+*.ipch/   # 163MB였던 Intellisense Precompiled Header 폴더
+*.db      # 70MB 이상이었던 Browse.VC.db 파일
